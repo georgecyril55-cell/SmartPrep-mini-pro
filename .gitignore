@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+*.sqlite3
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+
+# OS / Tools
+.DS_Store
+.vscode/
+.idea/
+
+# Streamlit cache
+.streamlit/
+
+# Temp files
+/tmp/
+*.pdf
+*.png
+*.jpg
+*.jpeg
